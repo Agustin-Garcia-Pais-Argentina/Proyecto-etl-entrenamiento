@@ -1,0 +1,13 @@
+#Archivos de entorno y seguridad
+credentials.json
+.env
+
+#Archivos basura
+__pycache__/
+*.pyc
+
+#Carpetas de entorno
+venv/
+env/
+.idea/
+.vscode/
